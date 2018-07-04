@@ -1,9 +1,6 @@
 Welcome to the MoreCrafting API Wiki
 
-You can create all recipe types with the api. And use events
+You can create all recipe types with the api. And use events. The API is little, but very nice
 
-## * 1. Create Recipes
-
-## * 2. Use Events
-
-## * 3. RecipeManager
+1. Create recipes
+2. Use events
